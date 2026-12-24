@@ -1,8 +1,8 @@
-# Startup funding data
+# Startup funding dataset: rounds, valuations and investors (CSV and JSON)
 
-Startup funding rounds as CSV and JSON: amount, valuation, investors, founders, date and a source link for every round.
+This is a free, open dataset of startup funding rounds. Each row has the company, round, amount, valuation, lead and other investors, date and a link to the source. It has 731 rounds from 147 companies, checked on December 23, 2026, including OpenAI, Anthropic, Databricks, Stripe, Ramp, Perplexity and many smaller startups.
 
-The set starts with 731 rounds from 147 companies, checked on December 23, 2026. It includes Databricks, Ramp, Cyera, ClickHouse, Lovable, Perplexity and many smaller startups.
+You can use it for anything, including commercial work, with credit (CC BY 4.0). [The Citing Company](https://thecitingcompany.com) keeps it.
 
 - [`data/startup-funding.csv`](data/startup-funding.csv)
 - [`data/startup-funding.json`](data/startup-funding.json)
@@ -17,6 +17,30 @@ The set starts with 731 rounds from 147 companies, checked on December 23, 2026.
 | Cyera | Series H | $1 billion | $20 billion | December 16, 2026 |
 | ClickHouse | Series E | $500 million | $25 billion | December 14, 2026 |
 | Halter | Series F | $255 million | $5.3 billion | December 15, 2026 |
+
+## Most valuable private startups in the data
+
+Latest valuation we could trace for each company. Public companies are left out.
+
+| Company | Valuation | As of | Status |
+|---|---|---|---|
+| OpenAI | $1.25 trillion | November 2026 | Reported |
+| ByteDance | $400 billion | November 13, 2026 | Reported |
+| Databricks | $236 billion | December 16, 2026 | Confirmed |
+| Stripe | $159 billion | February 24, 2026 | Confirmed |
+| Blue Origin | $140 billion | December 7, 2026 | Reported |
+
+## Most active investors in the data
+
+| Investor | Companies backed |
+|---|---|
+| Sequoia Capital | 36 |
+| Nvidia | 35 |
+| Andreessen Horowitz | 32 |
+| Coatue | 30 |
+| Lightspeed Venture Partners | 28 |
+
+These counts cover only the 147 companies in this dataset.
 
 ## Columns
 
@@ -45,9 +69,35 @@ df = pd.read_csv("https://thecitingcompany.com/data/files/startup-funding.csv")
 print(df.sort_values("amount_usd_million", ascending=False).head(10))
 ```
 
+## Use it from an AI agent
+
+The same data is in our free MCP server, so Claude, ChatGPT, Cursor or Codex can answer questions such as "which rounds did Sequoia Capital join this year?" Setup is in [tech-news-mcp](https://github.com/thecitingcompany/tech-news-mcp).
+
+```sh
+claude mcp add --transport http citing https://thecitingcompany.com/api/mcp/news
+```
+
+## Questions
+
+### Is this startup funding data free?
+
+Yes. It is under CC BY 4.0, so you can use, change and sell work built on it as long as you credit The Citing Company with a link.
+
+### Where do the figures come from?
+
+From company announcements, filings and news reports. The `source` column links to the page each figure comes from.
+
+### Does it cover every startup?
+
+No. It only has companies we have researched, mostly in tech and AI.
+
+### How do I get the latest rounds?
+
+Run `sh update.sh`, or read the CSV from the address above. The files in this repo are a copy from the date at the top, and the files on our site may be newer.
+
 ## Good to know
 
-The figures come from company announcements, filings and news reports, not from us. We have not audited the deals, and the list does not cover every startup. This is information, not investment advice.
+We have not audited the deals, and figures can change. This is information, not investment advice.
 
 Found a mistake or a missing round? Open an issue with a link to the source.
 
