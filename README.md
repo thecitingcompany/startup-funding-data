@@ -1,12 +1,13 @@
 # Startup funding dataset: rounds, valuations and investors (CSV and JSON)
 
-This is a free, open dataset of startup funding rounds. Each row has the company, round, amount, valuation, lead and other investors, date and a link to the source. It has 731 rounds from 147 companies, checked on December 23, 2026, including OpenAI, Anthropic, Databricks, Stripe, Ramp, Perplexity and many smaller startups.
+This is a free, open dataset of startup funding rounds. Each row has the company, round, amount, valuation, lead and other investors, date and a link to the source. It has 843 rounds from 172 companies, checked on December 28, 2026, including OpenAI, Anthropic, Databricks, Stripe, Ramp, Perplexity and many smaller startups.
 
 You can use it for anything, including commercial work, with credit (CC BY 4.0). [The Citing Company](https://thecitingcompany.com) keeps it.
 
 - [`data/startup-funding.csv`](data/startup-funding.csv)
 - [`data/startup-funding.json`](data/startup-funding.json)
 - Browse it with full company profiles: https://thecitingcompany.com/funding
+- What the numbers say: [startup funding statistics](https://thecitingcompany.com/data/startup-funding-statistics)
 
 ## Example
 
@@ -34,13 +35,13 @@ Latest valuation we could trace for each company. Public companies are left out.
 
 | Investor | Companies backed |
 |---|---|
-| Sequoia Capital | 36 |
-| Nvidia | 35 |
-| Andreessen Horowitz | 32 |
+| Sequoia Capital | 37 |
+| Nvidia | 37 |
+| Andreessen Horowitz | 33 |
+| Lightspeed Venture Partners | 31 |
 | Coatue | 30 |
-| Lightspeed Venture Partners | 28 |
 
-These counts cover only the 147 companies in this dataset.
+These counts cover only the 172 companies in this dataset.
 
 ## Columns
 
