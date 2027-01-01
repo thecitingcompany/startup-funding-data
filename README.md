@@ -1,6 +1,6 @@
 # Startup funding dataset: rounds, valuations and investors (CSV and JSON)
 
-This is a free, open dataset of startup funding rounds. Each row has the company, round, amount, valuation, lead and other investors, date and a link to the source. It has 843 rounds from 172 companies, checked on December 28, 2026, including OpenAI, Anthropic, Databricks, Stripe, Ramp, Perplexity and many smaller startups.
+This is a free, open dataset of startup funding rounds. Each row has the company, round, amount, valuation, lead and other investors, date and a link to the source. It has 845 rounds from 174 companies, updated on January 1, 2027, including OpenAI, Anthropic, Databricks, Stripe, Ramp, Perplexity and many smaller startups.
 
 You can use it for anything, including commercial work, with credit (CC BY 4.0). [The Citing Company](https://thecitingcompany.com) keeps it.
 
@@ -41,7 +41,7 @@ Latest valuation we could trace for each company. Public companies are left out.
 | Lightspeed Venture Partners | 31 |
 | Coatue | 30 |
 
-These counts cover only the 172 companies in this dataset.
+These counts cover only the 174 companies in this dataset.
 
 ## Columns
 
